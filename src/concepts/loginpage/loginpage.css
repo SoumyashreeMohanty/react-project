@@ -1,0 +1,142 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-container{
+    height: 100vh;
+    width: 100%;
+    background-color: plum;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-card{
+    height: 90vh;
+    width: 80%;
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+.login-left{
+    background-color: aqua;
+    flex: 1;
+    padding: 50px;
+    text-align: center;
+}
+.login-right{
+    flex: 1;
+    background-color: #8a70d6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.login-left h1 { font-size: 2rem; margin-bottom: 10px; }
+.login-left p { color: #666; margin-bottom: 30px; font-size: 0.9rem; }
+
+ */
+
+ .login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: 'Arial', sans-serif;
+}
+
+.login-card {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 900px;
+  max-width: 95%;
+}
+
+.login-left {
+  flex: 1;
+  padding: 50px;
+  text-align: center;
+}
+
+.login-right {
+  flex: 1;
+  background-color: #8a70d6; /* Purple theme from image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-left h1 { font-size: 2rem; margin-bottom: 10px; }
+.login-left p { color: #666; margin-bottom: 30px; font-size: 0.9rem; }
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group .icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 12px 12px 45px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  background: #f9f9f9;
+  outline: none;
+}
+
+.login-btn {
+  width: 40%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #8a70d6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.divider {
+  margin: 20px 0;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 25px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.illustration-wrapper img {
+  max-width: 100%;
+  border-radius: 15px;
+}
